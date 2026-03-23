@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.autosport.com)",
+      "WebFetch(domain:www.motorsport.com)",
+      "WebFetch(domain:the-race.com)",
+      "WebFetch(domain:www.planetf1.com)",
+      "WebFetch(domain:www.formula1.com)",
+      "WebFetch(domain:news.google.com)"
+    ]
+  }
+}
